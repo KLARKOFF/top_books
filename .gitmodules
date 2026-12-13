@@ -1,0 +1,3 @@
+[submodule "annas-archive-api"]
+	path = annas-archive-api
+	url = https://github.com/bitesized/annas-archive-api.git

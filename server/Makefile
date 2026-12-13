@@ -1,4 +1,4 @@
-.PHONY: build run dev
+.PHONY: build dev run
 
 build:
 	go build -v -o build/
